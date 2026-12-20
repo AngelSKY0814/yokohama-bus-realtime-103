@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>横浜市営バス リアルタイム表示</title>
+<title>横浜市営バス バスロケーション103系統</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#f5f5f5;font-family:"Yu Gothic","Meiryo",sans-serif;position:relative;min-height:2800px;overflow:auto}
@@ -22,7 +22,7 @@ body{background:#f5f5f5;font-family:"Yu Gothic","Meiryo",sans-serif;position:rel
 <body>
 <div class="line"></div>
 <div class="info-panel">
-  <div class="info-title">🚌 82系統</div>
+  <div class="info-title">105系統</div>
   <div class="info-label">現在運行中のバス</div>
   <div class="info-value"><span id="busCount">取得中...</span> 台</div>
   <div class="info-label">最終更新</div>
@@ -36,11 +36,12 @@ body{background:#f5f5f5;font-family:"Yu Gothic","Meiryo",sans-serif;position:rel
    画面に表示する共通停留所
 ---------------------------------------- */
 const stationNames=[
-  "八反橋","菅田町入口","ケアプラザ入口","片倉下町","下耕地",
-  "片倉町駅前","片倉町","日枝橋","神奈川土木事務所前","神大寺",
-  "六角橋西町","神奈川大学入口","六角橋","西神奈川２丁目","東白楽",
-  "神奈川公会堂入口","東神奈川駅西口","二ツ谷町","反町","青木橋",
-  "鶴屋町２丁目","鶴屋町３丁目","横浜駅西口"
+  "横浜駅前","↑横浜駅改札口前","戸部警察署前","戸部駅前","御所山",
+  "上原","伊勢町","戸部1丁目","野毛坂","日の出町１丁目",
+  "伊勢佐木町","長者町５丁目","伊勢佐木長者町駅前","長者町１丁目","石川町５丁目",
+  "打越町内会館前","山元町","山元町１丁目","山元町2丁目","山元町4丁目",
+  "滝の上","旭台","不動坂上","根岸七曲り下","立野高校入口","間門小学校前","三溪園南門入口","本牧市民公園前4・1",
+"本牧市民公園前2・3","本牧車庫前"
 ];
 
 const displayTop={
